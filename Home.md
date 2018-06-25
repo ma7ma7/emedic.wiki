@@ -1,1 +1,1 @@
-E-medic is a new project on building , is a school project built by an team of student, when we finish it we add all needed informations
+E-medic is a new project on building , is a school project built by an team of students, when we finish it we add all needed informations
